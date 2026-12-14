@@ -39,7 +39,8 @@ Network intrusion detection on the CIC-IoMT 2024 WiFi-MQTT dataset. Full pipelin
 
 ### 📫 Reach me
 
-[![Email](https://img.shields.io/badge/Email-wardah%40firsthold.cc-0A66C2?style=flat-square&logo=gmail&logoColor=white)](mailto:wardah@firsthold.cc)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ai--engineer--wardah-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ai-engineer-wardah/)
+[![Email](https://img.shields.io/badge/Email-wardah%40firsthold.cc-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:wardah@firsthold.cc)
 
 ---
 
